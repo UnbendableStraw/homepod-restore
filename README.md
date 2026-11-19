@@ -45,7 +45,7 @@ Some of these come from software, some from hardware.  The only way to tell is t
 
 - A first-gen HomePod (A1639)
 - A Mac
-- **A USB adapter for the HomePod's debug port.** You can [buy a premade adapter](https://nicsfix.com/shop) or [try to make your own](https://github.com/UnbendableStraw/homepwn-simple). You *can* solder a USB cable straight to the debug port, but I don't recommend it. The pads are very fragile, and IF you manage to not mangle it, leftover solder can still inhibit a proper usb adapter's connection.
+- **A USB adapter for the HomePod's debug port.** You can [buy a premade adapter](https://portal.nicsfix.com/shop) or [try to make your own](https://github.com/UnbendableStraw/homepwn-simple). You *can* solder a USB cable straight to the debug port, but I don't recommend it. The pads are very fragile, and IF you manage to not mangle it, leftover solder can still inhibit a proper usb adapter's connection.
 - [Homebrew](https://brew.sh/)
 - A signed .ipsw. [Download mine (18.3)](https://nicsfix.com/ipsw/18.3.ipsw) or [build your own](#building-your-own-ipsw).
 
